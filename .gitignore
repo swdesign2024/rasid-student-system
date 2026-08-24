@@ -1,0 +1,21 @@
+# Visual Studio directories
+[Oo]bj/
+[Bb]in/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Database files (إذا أردت تجنب رفع قاعدة البيانات المحلية وضخامتها)
+*.mdf
+*.ldf
+
+# Screenshots or large assets if you want to keep repo light (اختياري)
+# Screenshots/
